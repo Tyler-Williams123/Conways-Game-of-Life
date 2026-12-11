@@ -7,7 +7,7 @@
 
 #define SIDE_SIZE 128
 #define SIZE SIDE_SIZE * SIDE_SIZE
-#define SHADER_BUFFER_SIZE 1700
+#define SHADER_BUFFER_SIZE 4096
 
 #define Up(y)    (((y) + 1) % SIDE_SIZE)
 #define Down(y)  (((y) - 1 + SIDE_SIZE) % SIDE_SIZE)
