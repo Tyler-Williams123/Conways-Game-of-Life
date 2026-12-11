@@ -52,3 +52,7 @@ Run the game from the project folder, because it loads the `.glsl` shader files 
 ## How It Works
 
 The board is stored in two GPU buffers. Each generation, the compute shader reads the current state from one and writes the next state to the other, then the two swap roles. Cells are drawn with instanced rendering, directly from the current buffer.
+
+## Download
+
+[**Download for Windows**](https://github.com/Tyler-Williams123/Conways-Game-of-Life/releases/latest/download/Conways-Game-of-Life.zip). Extract the whole zip, then run `game.exe`.
